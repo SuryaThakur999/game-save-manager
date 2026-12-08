@@ -1,0 +1,13 @@
+{
+  "_comment": "Optional map of game name -> typical save location. Edit paths to match your system; these are illustrative, not auto-detected.",
+  "games": {
+    "example-rpg": {
+      "save_glob": "~/Documents/My Games/ExampleRPG/Saves/*.sav",
+      "store": "~/game-backups/example-rpg"
+    },
+    "example-survival": {
+      "save_glob": "~/AppData/LocalLow/ExampleStudio/Survival/*.dat",
+      "store": "~/game-backups/example-survival"
+    }
+  }
+}
