@@ -20,7 +20,7 @@ after an in-game action and it tells you which byte range the game wrote.
 ## Install
 
 ```bash
-git clone https://github.com/<your-username>/game-save-manager.git
+git clone https://github.com/SuryaThakur999/game-save-manager.git
 cd game-save-manager
 pip install -e .
 ```
